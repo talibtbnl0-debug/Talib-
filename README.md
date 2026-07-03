@@ -1,0 +1,2 @@
+# Talib-
+ALL IN ONE AI PLATFORM 
